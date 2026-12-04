@@ -1,89 +1,34 @@
-🚀 GPU Specialization Capstone Project
-GPU Device Identification Using CUDA
-Exploring NVIDIA GPU Architecture with CUDA C++
+# 🚀 GPU Specialization Capstone Project
 
-📌 Project Overview
+# GPU Device Identification Using CUDA
+
+### Exploring NVIDIA GPU Architecture with CUDA C++
+
+## 📌 Project Overview
+
 This project demonstrates GPU device identification using NVIDIA CUDA programming.
 
 It detects available CUDA devices and displays important hardware information such as GPU name, compute capability, multiprocessor count, and total global memory.
 
 The project helps understand GPU architecture and CUDA device management.
 
-🎯 Project Objectives
-Identify available NVIDIA GPU devices.
-Retrieve GPU hardware information.
-Understand CUDA device properties.
-Compile and execute CUDA programs.
-Verify successful GPU program execution.
-✨ Key Features
-🔍 Automatic GPU device detection
-💻 GPU device name identification
-⚙️ Compute capability information
-🧩 Multiprocessor count
-💾 Total global memory information
-✅ CUDA error checking
-🛠️ Technologies Used
-Technology	Purpose
-CUDA C++	GPU programming
-NVIDIA GPU	GPU execution
-NVCC	CUDA compilation
-Google Colab	Development environment
-GitHub	Code repository
-📂 Project Structure
-GPU-Specialization-Capstone/
-│
-├── multi_gpu.cu
-├── Makefile
-├── README.md
-└── GPU_Project_Proof.zip
-⚙️ Requirements
-NVIDIA CUDA-compatible GPU
-CUDA Toolkit
-NVIDIA CUDA Compiler (NVCC)
-Linux environment or Google Colab with CUDA support
-🚀 Compilation
-Compile the CUDA source code:
+## 🎯 Project Objectives
 
-nvcc multi_gpu.cu -o multi_gpu
-Alternatively, use:
+- Identify available NVIDIA GPU devices.
+- Retrieve GPU hardware information.
+- Understand CUDA device properties.
+- Compile and execute CUDA programs.
+- Verify successful GPU program execution.
 
-make
-▶️ Execution
-Run the compiled program:
+## ✨ Key Features
 
-./multi_gpu
-📊 Sample Output
-Number of CUDA Devices: 1
+- Automatic GPU device detection.
+- GPU device name identification.
+- Compute capability information.
+- Multiprocessor count.
+- Total global memory information.
+- CUDA error checking.
 
-GPU Device 0
-Device Name: NVIDIA Tesla T4
-Compute Capability: 7.5
-Multiprocessors: 40
-Total Global Memory: 15102 MB
-Note: Actual output depends on the available GPU.
+## 🛠️ Technologies Used
 
-🧪 Testing and Validation
-The program is tested by:
-
-Checking CUDA device availability.
-Retrieving GPU properties.
-Displaying device information.
-Verifying successful execution.
-📚 Learning Outcomes
-Learned basic CUDA programming.
-Understood GPU device identification.
-Explored NVIDIA GPU architecture.
-Practiced CUDA compilation and execution.
-Improved debugging and validation skills.
-👩‍💻 Author
-Kanchana Pandiyan
-
-GitHub: @kanchanapandiyan3666-ops
-
-🎓 Course
-GPU Specialization Capstone Project
-
-⭐ Thank you for visiting my project! ⭐
-
-Clean
-make clean
+| Technology |
